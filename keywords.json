@@ -1,0 +1,52 @@
+{
+  "note": "Danh sách mẫu, chưa ký. Operations sửa và ký trước khi ẩn thật. Máy khớp cả câu có dấu và không dấu. Không tự thêm từ khi chưa có ví dụ.",
+  "spam": [
+    "zalo",
+    "ib giá",
+    "inbox giá",
+    "kiếm tiền",
+    "việc nhẹ lương cao",
+    "làm giàu nhanh",
+    "whatsapp",
+    "telegram"
+  ],
+  "insult": [
+    "ngu",
+    "óc chó",
+    "súc vật",
+    "mất dạy",
+    "khốn nạn",
+    "đồ rác",
+    "stupid",
+    "idiot",
+    "moron"
+  ],
+  "complaint": [
+    "hàng lỗi",
+    "giao chậm",
+    "hoàn tiền",
+    "lừa đảo",
+    "chất lượng kém",
+    "không giao",
+    "hỏng hàng",
+    "đòi tiền",
+    "tệ quá",
+    "refund",
+    "scam",
+    "defective",
+    "poor quality",
+    "never arrived",
+    "slow shipping"
+  ],
+  "competitor_names": ["hangdoitau"],
+  "competitor_attack": ["kéo khách", "đừng mua"],
+  "price_comparison": [
+    "rẻ hơn",
+    "giá rẻ hơn",
+    "so giá",
+    "cheaper",
+    "cheaper than",
+    "price is lower"
+  ],
+  "off_topic": ["thời tiết", "bóng đá", "hôm nay ăn gì"]
+}

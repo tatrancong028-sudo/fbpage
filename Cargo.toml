@@ -1,0 +1,21 @@
+[package]
+name = "fbpage"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Hide Facebook Page and ad comments with the official Graph API. Never deletes or replies."
+
+[dependencies]
+axum = "0.7.9"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+hex = "0.4"
+hmac = "0.12"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+
+[dev-dependencies]
+http-body-util = "0.1"
+tower = { version = "0.4", features = ["util"] }
